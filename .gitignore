@@ -1,11 +1,11 @@
-# Ignore everything at the top level except sbx, .githooks, .env.example, README.md, case-study, and this file
+# Ignore everything at the top level except sbx, .githooks, .env.example, README.md, docs (case study site), and this file
 /*
 !/sbx/
 !/.gitignore
 !/.githooks/
 !/.env.example
 !/README.md
-!/case-study/
+!/docs/
 
 # Local SQLite databases (e.g. dev-state.db built from sbx/db/seed.sql)
 *.db
