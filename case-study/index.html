@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+<title>PenguinBox · Run long-lived AI agents on your own infrastructure</title>
+<meta name="description" content="PenguinBox simplifies sandbox management on Google Cloud, detects idle agents and preserves their execution state.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111318">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Karla:wght@400;500;700&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="css/site.css">
+
+</head>
+<body class="page-home">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header" data-open="false">
+  <div class="container bar">
+    <a class="brand" href="index.html"><img src="assets/penguinbox-logo.webp" width="2928" height="968" alt="PenguinBox"></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+      <span class="sr-only">Menu</span><span class="burger" aria-hidden="true"></span>
+    </button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="case-study.html">Case Study</a></li>
+        <li><a href="#" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="container">
+    <div class="hero-text">
+      <p class="eyebrow">Persistent sandboxes for AI agents</p>
+      <h1>Run long-lived AI agents on your <span class="ul">own</span> infrastructure.</h1>
+      <p class="lede">PenguinBox simplifies sandbox management on Google Cloud, automatically detects idle agents and preserves their execution state.</p>
+      <a class="btn btn-primary" href="case-study.html">Read Case Study <span aria-hidden="true">→</span></a>
+    </div>
+
+    <div class="hero-art">
+      <div class="stage" role="img" aria-label="Illustration of a laptop showing a PenguinBox dashboard. Five sandboxes are listed, some running and some paused, with the PenguinBox penguin mascot beside the laptop.">
+        <div class="hl-shape"></div>
+        <div class="glow"></div>
+        <div class="scene">
+          <div class="laptop">
+            <div class="lid"><div class="bezel"><span class="cam"></span>
+              <div class="screen">
+                <div class="dash-top"><span class="dash-brand"><i class="dot live"></i>penguinbox dashboard</span><span class="dash-proj">your-gcp-project</span></div>
+                <div class="dash-stats">
+                  <div><small>Sandboxes</small><b>5</b></div>
+                  <div><small>Running</small><b class="swap"><span class="sa">3</span><span class="sb">2</span></b></div>
+                  <div><small>Paused</small><b class="swap"><span class="sa">2</span><span class="sb">3</span></b></div>
+                </div>
+                <div class="dash-table">
+                  <div class="dash-row dash-head"><span>Sandbox</span><span>State</span><span>Activity</span></div>
+                  <div class="dash-row"><span>agent-refactor</span><span class="pill run">Running</span><span class="bars"><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+                  <div class="dash-row"><span>agent-tests</span><span class="pill run">Running</span><span class="bars"><i></i><i></i><i></i><i></i><i></i><i></i></span></div>
+                  <div class="dash-row"><span>agent-migrate</span><span class="swap pillbox"><span class="sa pill run">Running</span><span class="sb pill pause">Paused</span></span><span class="swap actbox"><span class="sa bars"><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="sb note">state saved</span></span></div>
+                  <div class="dash-row"><span>agent-docs</span><span class="pill pause">Paused</span><span class="note">waiting for you</span></div>
+                  <div class="dash-row"><span>agent-review</span><span class="pill pause">Paused</span><span class="note">state saved</span></div>
+                </div>
+                <div class="dash-foot"><span>Memory returned by paused sandboxes</span><span class="meter"><i></i></span><b>~660 MB</b></div>
+              </div>
+            </div></div>
+            <div class="base"><div class="deck"><span class="keys"></span><span class="pad"></span></div></div>
+          </div>
+          <div class="chip chip-a"><span class="dot pause"></span>Paused · state saved</div>
+          <div class="chip chip-b"><span class="dot live"></span>Resumed in about 2 s</div>
+          <img class="mascot" src="assets/mascot.png" width="560" height="466" alt="" loading="eager">
+        </div>
+      </div>
+      <p class="art-note">Illustrative dashboard</p>
+    </div>
+  </div>
+</section>
+
+<section class="stats" aria-labelledby="stats-h">
+  <div class="container">
+    <h2 id="stats-h" class="sr-only">PenguinBox test results</h2>
+    <dl class="stat-grid">
+      <div class="stat"><dt>to pause a sandbox</dt><dd><span class="n">~15</span><span class="u">seconds</span></dd></div>
+      <div class="stat"><dt>to resume, with programs still running</dt><dd><span class="n">~2</span><span class="u">seconds</span></dd></div>
+      <div class="stat"><dt>of memory returned per paused sandbox</dt><dd><span class="n">~660</span><span class="u">MB</span></dd></div>
+    </dl>
+    <p class="stat-note">Measured on one Google Cloud machine with 8 CPUs and 32 GB of memory. <a href="case-study.html#performance-and-optimizations">See the test details</a></p>
+  </div>
+</section>
+
+<section class="vp" aria-labelledby="own-h">
+  <div class="container"><div class="vp-grid">
+    <div class="vp-text">
+      <span class="vp-num" aria-hidden="true">01</span>
+      <p class="eyebrow">Ownership</p>
+      <h2 id="own-h">Your Google Cloud. Your infrastructure.</h2>
+      <p>Run isolated sandboxes in your own Google Cloud project and retain ownership of your cloud resources.</p>
+    </div>
+    <div class="vp-art fig" aria-hidden="true"><div class="frame">
+      <div class="win">
+        <div class="win-bar"><i></i><i></i><i></i><span>console · your-gcp-project</span></div>
+        <div class="win-body">
+          <ul class="res">
+            <li><span class="ico b"></span><div><b>penguinbox-vm</b><small>Compute Engine VM</small></div><span class="pill run">Yours</span></li>
+            <li><span class="ico y"></span><div><b>snapshot bucket</b><small>Cloud Storage</small></div><span class="pill run">Yours</span></li>
+            <li><span class="ico b"></span><div><b>API server</b><small>Runs on the VM</small></div><span class="pill run">Yours</span></li>
+          </ul>
+          <div class="win-foot"><span>Billing</span><b>your account</b><span>Keys</span><b>your project</b></div>
+        </div>
+      </div>
+    </div></div>
+  </div></div>
+</section>
+
+<section class="vp rev" aria-labelledby="simple-h">
+  <div class="container"><div class="vp-grid">
+    <div class="vp-text">
+      <span class="vp-num" aria-hidden="true">02</span>
+      <p class="eyebrow">Simplicity</p>
+      <h2 id="simple-h">Build agents, not sandbox infrastructure.</h2>
+      <p>Provision and manage isolated sandboxes through a simple SDK, without maintaining your own orchestration.</p>
+    </div>
+    <div class="vp-art fig y" aria-hidden="true"><div class="frame">
+      <div class="win">
+        <div class="win-bar"><i></i><i></i><i></i><span>terminal</span></div>
+        <pre class="term"><span class="c1">$</span> pip install penguinbox
+<span class="c1">$</span> penguinbox <span class="cy">install</span>
+<span class="cb">  ✓ VM · snapshot bucket · API server</span>
+<span class="c1">$</span> penguinbox <span class="cy">deploy</span>
+
+<span class="cy">@agent</span>
+def my_agent(message, history, sandbox):
+    <span class="c1"># run commands, edit files</span>
+    return reply<span class="caret"></span></pre>
+      </div>
+    </div></div>
+  </div></div>
+</section>
+
+<section class="vp" aria-labelledby="eff-h">
+  <div class="container"><div class="vp-grid">
+    <div class="vp-text">
+      <span class="vp-num" aria-hidden="true">03</span>
+      <p class="eyebrow">Efficiency</p>
+      <h2 id="eff-h">Reduce idle compute costs.</h2>
+      <p>Detect idle agents, suspend their sandboxes and preserve execution state for later resumption.</p>
+    </div>
+    <div class="vp-art fig" aria-hidden="true"><div class="frame">
+      <div class="win">
+        <div class="win-bar"><i></i><i></i><i></i><span>idle compute · same four waits</span></div>
+        <div class="win-body chart">
+          <p class="chart-h">Time the sandbox keeps running while the agent waits</p>
+          <div class="barrow"><span>5-minute timer</span><div class="track"><i class="bar gray" style="width:100%"></i></div><b>780 s</b></div>
+          <div class="barrow"><span>PenguinBox</span><div class="track"><i class="bar blue" style="width:25.6%"></i></div><b>~200 s</b></div>
+          <p class="chart-f">Waits of 2, 10, 1 and 7 minutes</p>
+        </div>
+      </div>
+    </div></div>
+    <p class="sr-only">Test result: with four waits of 2, 10, 1 and 7 minutes, a 5-minute timer kept the sandbox running for 780 seconds. PenguinBox kept it running for about 200 seconds.</p>
+  </div></div>
+</section>
+
+<section class="team" id="team" aria-labelledby="team-h">
+  <div class="container">
+    <div class="team-head">
+      <div><h2 id="team-h">Meet the <span class="ul">team.</span></h2>
+      <p class="sub">The engineers behind PenguinBox.</p></div>
+      <img class="team-logo" src="assets/penguinbox-mark.png" width="850" height="710" alt="" loading="lazy">
+    </div>
+    <div class="cards">
+      <article class="card"><div class="photo"><img src="assets/team/aidan.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Aidan"></div><h3>Aidan</h3><p class="role">Software Engineer</p><ul class="links"><li><a href="#">LinkedIn ↗</a></li><li><a href="#">GitHub ↗</a></li></ul></article>
+      <article class="card"><div class="photo"><img src="assets/team/kiya.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Kiya"></div><h3>Kiya</h3><p class="role">Software Engineer</p><ul class="links"><li><a href="#">LinkedIn ↗</a></li><li><a href="#">GitHub ↗</a></li></ul></article>
+      <article class="card"><div class="photo"><img src="assets/team/lily.jpg" width="800" height="1000" loading="lazy" alt="Portrait of Lily"></div><h3>Lily</h3><p class="role">Software Engineer</p><ul class="links"><li><a href="#">LinkedIn ↗</a></li><li><a href="#">GitHub ↗</a></li></ul></article>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container foot">
+    <a class="brand" href="index.html"><img src="assets/penguinbox-logo.webp" width="2928" height="968" alt="PenguinBox"></a>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="case-study.html">Case Study</a></li>
+        <li><a href="#" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </nav>
+    <small>© 2026 PenguinBox</small>
+  </div>
+</footer>
+
+<script src="js/site.js" defer></script>
+</body>
+</html>

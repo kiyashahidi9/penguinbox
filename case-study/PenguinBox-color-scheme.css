@@ -1,0 +1,22 @@
+/* PenguinBox colour scheme: Electric Night (dark), as used in css/site.css.
+   Values are approximate: sampled from electric-night.png. */
+:root {
+  /* Backgrounds */
+  --bg: #111318;        /* page background */
+  --surface: #1C2029;   /* cards, team and feature panels */
+  --surface-2: #232835; /* table headers, code chips */
+  --ink: #0B0D12;       /* footer */
+
+  /* Lines */
+  --line: #2A3140;        /* dividers */
+  --line-strong: #3A455A; /* card and frame borders */
+
+  /* Text */
+  --text: #F4F5F7;       /* headings */
+  --body-text: #C9CED8;  /* body copy */
+  --muted: #A8AEBA;      /* captions, labels, secondary text */
+
+  /* Accents */
+  --blue: #428BF6;   /* links, primary button, offset shapes */
+  --yellow: #F8DD5B; /* underlines, numbers, offset shapes */
+}
